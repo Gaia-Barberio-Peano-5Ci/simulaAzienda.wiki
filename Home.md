@@ -10,7 +10,7 @@ In pratica la valenza maggiore di questa iniziativa formativa risiede nel fatto 
 
 - favorendo lo sviluppo di  precise competenze di ruolo;
 - stimolando la capacità di adattamento;
--abituando le persone a prevedere, favorire e gestire i cambiamenti che interessano la loro specifica attività, il mondo 
+- abituando le persone a prevedere, favorire e gestire i cambiamenti che interessano la loro specifica attività, il mondo 
  aziendale ed il mondo del lavoro in generale.
 
 In questo modo, innanzitutto, un giovane comincia a "cogliere" uno dei requisiti di base funzionale alla vita aziendale: essere in grado di agire con efficacia ed efficienza, dal punto di vista cognitivo, realizzativo e relazionale, entro contesti complessi in continua evoluzione. In secondo luogo può effettuare un inserimento lavorativo maggiormente consapevole, attivo e produttivo.
